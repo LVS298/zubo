@@ -1,7 +1,7 @@
-更新时间: 2026-12-21 08:40:08（北京时间）
+更新时间: 2026-12-22 03:08:50（北京时间）
 
 更新时间,#genre#
-2026-12-21 08:40:08,https://kakaxi-1.asia/LOGO/Disclaimer.mp4
+2026-12-22 03:08:50,https://kakaxi-1.asia/LOGO/Disclaimer.mp4
 
 央视频道,#genre#
 CCTV1,http://1.198.67.15:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -25,6 +25,7 @@ CCTV3,http://125.43.247.137:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&a
 CCTV3,http://172.16.0.200:8008/paiptv/cctv3.m3u8
 CCTV4,http://1.198.67.15:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://114.241.110.52:85/tsfile/live/4/1004_1.m3u8?key=txiptv
+CCTV4,http://120.196.235.42:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://125.42.151.117:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://125.43.247.137:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://172.16.0.200:8008/paiptv/cctv4.m3u8
@@ -68,6 +69,7 @@ CCTV10,http://172.16.0.200:8008/paiptv/cctv10.m3u8
 CCTV11,http://1.198.67.15:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://61.136.172.236:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://114.241.110.52:85/tsfile/live/11/1011_1.m3u8?key=txiptv
+CCTV11,http://120.196.235.42:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://125.42.151.117:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://125.43.247.137:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://172.16.0.200:8008/paiptv/cctv11.m3u8
@@ -80,6 +82,7 @@ CCTV12,http://172.16.0.200:8008/paiptv/cctv12.m3u8
 CCTV13,http://1.198.67.15:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://61.136.172.236:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://114.241.110.52:85/tsfile/live/13/1013_1.m3u8?key=txiptv
+CCTV13,http://120.196.235.42:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://125.42.151.117:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://125.43.247.137:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://172.16.0.200:8008/paiptv/cctv13.m3u8
@@ -92,6 +95,7 @@ CCTV14,http://172.16.0.200:8008/paiptv/cctv14.m3u8
 CCTV15,http://1.198.67.15:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://61.136.172.236:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://114.241.110.52:85/tsfile/live/15/1015_1.m3u8?key=txiptv
+CCTV15,http://120.196.235.42:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://125.42.151.117:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://125.43.247.137:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://172.16.0.200:8008/paiptv/cctv15.m3u8
@@ -147,6 +151,7 @@ CCTV17,http://172.16.0.200:8008/paiptv/cctv17.m3u8
 广西卫视,http://144.123.220.47:80/wh7f454c46tw111685212_1092286008/2/00/CHANNEL00000038/2540800/1.m3u8
 广西卫视,http://61.136.172.236:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 广西卫视,http://114.241.110.52:85/tsfile/live/46/1046_1.m3u8?key=txiptv
+广西卫视,http://120.196.235.42:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0
 广西卫视,http://125.43.247.137:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
 广西卫视,http://218.13.170.98:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://1.198.67.15:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -244,16 +249,20 @@ CCTV17,http://172.16.0.200:8008/paiptv/cctv17.m3u8
 吉林卫视,http://218.13.170.98:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视,http://1.198.67.15:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视,http://114.241.110.52:85/tsfile/live/50/1050_1.m3u8?key=txiptv
+内蒙古卫视,http://120.196.235.42:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视,http://218.13.170.98:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视,http://1.198.67.15:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视,http://144.123.220.43:80/wh7f454c46tw3596018626_1806805609/2/00/CHANNEL00000043/2540800/1.m3u8
+宁夏卫视,http://120.196.235.42:9901/tsfile/live/1083_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视,http://218.13.170.98:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 山西卫视,http://1.198.67.15:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 山西卫视,http://114.241.110.52:85/tsfile/live/49/1049_1.m3u8?key=txiptv
+山西卫视,http://120.196.235.42:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 山西卫视,http://125.43.247.137:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 山西卫视,http://218.13.170.98:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视,http://1.198.67.15:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视,http://114.241.110.52:85/tsfile/live/48/1048_1.m3u8?key=txiptv
+陕西卫视,http://120.196.235.42:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视,http://218.13.170.98:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 甘肃卫视,http://150.138.8.143/00/SNM/CHANNEL00000349/index.m3u8
 甘肃卫视,http://218.13.170.98:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -262,10 +271,14 @@ CCTV17,http://172.16.0.200:8008/paiptv/cctv17.m3u8
 新疆卫视,http://1.198.67.15:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 新疆卫视,http://144.123.220.43:80/wh7f454c46tw3619216835_-1782766063/2/00/CHANNEL00000044/2540800/1.m3u8
 新疆卫视,http://218.13.170.98:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+西藏卫视,http://120.196.235.42:9901/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
 西藏卫视,http://218.13.170.98:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+兵团卫视,http://120.196.235.42:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
 兵团卫视,http://218.13.170.98:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
 山东教育卫视,http://150.138.8.143/00/SNM/CHANNEL00000331/index.m3u8
 数字频道,#genre#
+CHC影迷电影,http://120.196.235.42:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+凤凰卫视中文台,http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 纪实人文,http://150.138.8.143/00/SNM/CHANNEL00000333/index.m3u8
 金鹰纪实,http://150.138.8.143/00/SNM/CHANNEL00000334/index.m3u8
 卡酷少儿,http://1.198.67.15:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -274,11 +287,15 @@ CCTV17,http://172.16.0.200:8008/paiptv/cctv17.m3u8
 卡酷少儿,http://218.13.170.98:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰卡通,http://1.198.67.15:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰卡通,http://144.123.220.42:80/wh7f454c46tw141994439_-123240046/2/00/CHANNEL00000047/2540800/1.m3u8
+金鹰卡通,http://120.196.235.42:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰卡通,http://125.42.151.117:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰卡通,http://125.43.247.137:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰卡通,http://172.16.0.200:8008/paiptv/jykt.m3u8
 优漫卡通,http://1.198.67.15:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 哈哈炫动,http://1.198.67.15:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 哈哈炫动,http://144.123.220.38:80/wh7f454c46tw184021769_1366609685/2/00/CHANNEL00000050/2540800/1.m3u8
+哈哈炫动,http://120.196.235.42:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
 嘉佳卡通,http://1.198.67.15:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
+嘉佳卡通,http://120.196.235.42:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
 嘉佳卡通,http://125.42.151.117:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+经典电影,http://120.196.235.42:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
